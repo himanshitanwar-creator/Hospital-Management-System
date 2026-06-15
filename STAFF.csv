@@ -1,0 +1,8 @@
+StaffID,Username,ContactNo,EmailID,Role
+1,Alice,1234567890,alice@123.com,Manager
+2,Bob,2345678901,bob@453.com,Chef
+3,jiya,7896789012,jiya564.com,Barista
+4,raj,9876789012,raj@897.com,Barista
+5,anil,5676789012,anil234.com,Waiter
+6,aditi,9676789012,aditi@786.com,Waitresses
+7,sameer,9546789012,sameer@453.com,Waiter
