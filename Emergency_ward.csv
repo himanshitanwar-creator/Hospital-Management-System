@@ -1,0 +1,3 @@
+E_No,P_Name,Arrival_Time,E_Status,BG,Bed_assigned,Surgery,OT/ICU
+E001,Mark Lane,12:30:00,Level 2,B+,Yes,No,ICU
+E002,Sara Cole,13:15:00,Level 1,O-,No,Yes,OT

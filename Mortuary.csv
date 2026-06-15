@@ -1,0 +1,3 @@
+D_ID,D_Name,D_Date,D_Type,COD,Postmortem,Fund
+D001,Bob Dead,20-06-2026,Store,Natural,Yes,NULL
+D002,Ann Gone,19-06-2026,Funeral,Accident,No,5000

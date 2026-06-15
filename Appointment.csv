@@ -1,0 +1,3 @@
+Apt_No,P_Name,P_No,Apt_Date,Apt_time,Dr_Name,Visit_type,Status
+A001,John Doe,9876543210,20-06-2026,10:00:00,Alice Smith,New,Confirmed
+A002,Jane Roe,9123456780,21-06-2026,11:30:00,Bob Brown,Followup,Pending
